@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timer Running</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="timer-page-body">
+
+  <div class="timer-page-container">
+    <svg class="progress-ring" width="300" height="300">
+      <title>Timer Progress</title>
+      <desc>A circular progress bar indicating the remaining time.</desc>
+      <circle class="progress-ring__circle-bg" stroke-width="15" fill="transparent" r="140" cx="150" cy="150"/>
+      <circle class="progress-ring__circle" stroke-width="15" fill="transparent" r="140" cx="150" cy="150"/>
+    </svg>
+    <h1 id="countdown">00:00</h1>
+    <a href="index.html" class="back-link">Cancel and Go Back</a>
+  </div>
+
+  <div id="notification" class="hidden">⏰ Time's Up!</div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Timer App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>⏳ Smart Timer</h1>
+
+    <section class="preset-section">
+      <h2>🥚 Egg Timers</h2>
+      <div id="egg-timers" class="timer-buttons"></div>
+
+      <h2>🍵 Tea Timers</h2>
+      <div id="tea-timers" class="timer-buttons"></div>
+    </section>
+
+    <section class="custom-section">
+      <h2>⏱ Custom Timer</h2>
+      <form id="custom-timer-form">
+        <label for="custom-minutes">Enter minutes:</label>
+        <input type="number" id="custom-minutes" placeholder="5">
+        <button type="submit">Start Custom Timer</button>
+      </form>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

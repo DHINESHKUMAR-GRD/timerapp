@@ -1,0 +1,131 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #000000; /* Black background */
+  color: #FFD700; /* Gold text */
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin: 10px 0;
+  color: #FFD700; /* Gold headings */
+}
+
+.app-container {
+  max-width: 400px;
+  margin: auto;
+  background: #1a1a1a; /* Dark grey container */
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 15px rgba(255, 215, 0, 0.2); /* Gold glow */
+  border: 1px solid #444;
+}
+
+label {
+  color: #ccc; /* Lighter grey for label text */
+}
+
+.timer-buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #FFD700; /* Gold background */
+  color: #000000; /* Black text */
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.timer-buttons button:hover {
+  background: #e6c300; /* Darker gold on hover */
+}
+
+.custom-section input {
+  padding: 8px;
+  width: 60%;
+  margin-right: 10px;
+  background-color: #333;
+  color: #FFD700;
+  border: 1px solid #555;
+  border-radius: 5px;
+}
+
+.custom-section button {
+  /* This will inherit styles from .timer-buttons button if we add the class, but let's style it directly for now */
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #FFD700;
+  color: #000000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.progress-ring {
+  transform: rotate(-90deg);
+  margin: 20px auto;
+}
+
+.progress-ring__circle {
+  transition: stroke-dashoffset 1s linear;
+  stroke: #007bff;
+}
+
+#notification {
+  margin-top: 20px;
+  background: #ff4747;
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* --- Styles for the new Timer Page (timer.html) --- */
+
+.timer-page-body {
+  background-color: #000000; /* Black background */
+  color: #FFD700; /* Gold text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  padding: 0;
+}
+
+.timer-page-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.timer-page-body .progress-ring {
+  margin: 0;
+}
+
+.timer-page-body .progress-ring__circle {
+  stroke: #FFD700; /* Gold progress stroke */
+}
+
+.timer-page-body .progress-ring__circle-bg {
+  stroke: #444; /* Dark grey background for the circle path */
+}
+
+.timer-page-body #countdown {
+  font-size: 5rem;
+  position: absolute; /* Position text over the SVG */
+}
+
+.back-link {
+  color: #aaa;
+  margin-top: 40px;
+  text-decoration: none;
+}
